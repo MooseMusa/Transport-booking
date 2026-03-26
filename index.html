@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MooseMusa Matatu</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* HEADER */
+header {
+    padding: 15px;
+    background: #020617;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #22c55e;
+}
+
+/* HERO */
+.hero {
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 1.8rem;
+}
+
+.search-box {
+    margin-top: 15px;
+}
+
+.search-box input, .search-box select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* ROUTES */
+.routes {
+    padding: 20px;
+}
+
+.route-card {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.route-card h3 {
+    margin: 0;
+}
+
+.price {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+/* FLOATING BUTTON */
+.book-btn {
+    position: fixed;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #22c55e;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* BOTTOM NAV */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #020617;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+.bottom-nav div {
+    text-align: center;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>MooseMusa</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Where are you going?</h2>
+
+    <div class="search-box">
+        <input type="text" placeholder="From (e.g Nakuru)">
+        <input type="text" placeholder="To (e.g Nairobi)">
+        <input type="date">
+    </div>
+</section>
+
+<!-- ROUTES -->
+<section class="routes">
+    <div class="route-card">
+        <h3>Nakuru → Nairobi</h3>
+        <p class="price">Ksh 500</p>
+    </div>
+
+    <div class="route-card">
+        <h3>Nakuru → Eldoret</h3>
+        <p class="price">Ksh 700</p>
+    </div>
+
+    <div class="route-card">
+        <h3>Nakuru → Nyahururu</h3>
+        <p class="price">Ksh 300</p>
+    </div>
+</section>
+
+<!-- FLOATING BUTTON -->
+<button class="book-btn" onclick="book()">Book Seat</button>
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+    <div onclick="home()">🏠<br>Home</div>
+    <div onclick="routes()">🚌<br>Routes</div>
+    <div onclick="contact()">📞<br>Contact</div>
+</div>
+
+<script>
+function book() {
+    alert("Booking successful! Proceed to M-Pesa.");
+}
+
+function home() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function routes() {
+    document.querySelector(".routes").scrollIntoView({ behavior: "smooth" });
+}
+
+function contact() {
+    alert("Call: 0743327346");
+}
+</script>
+
+</body>
+                                         </html>
